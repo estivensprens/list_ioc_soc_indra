@@ -1,0 +1,3 @@
+http://iocccu.minsaitco.com:2052/indraltam/soar/api/v1/FIREWALL/DOMAIN/UCC 
+http://iocccu.minsaitco.com:2052/indraltam/soar/api/v1/FIREWALL/URL/UCC 
+http://iocccu.minsaitco.com:2052/indraltam/soar/api/v1/FIREWALL/IP/UCC 
